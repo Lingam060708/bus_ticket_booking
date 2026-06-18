@@ -1,0 +1,283 @@
+/* ==============================
+   SeatBooking.css
+   Modern Colorful Bus Booking UI
+   ============================== */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Main Container */
+.seat-container {
+  min-height: 100vh;
+  padding: 20px;
+
+  background: linear-gradient(
+    135deg,
+    #667eea 0%,
+    #764ba2 25%,
+    #ff6a88 50%,
+    #ff9a44 75%,
+    #4facfe 100%
+  );
+
+  background-size: 400% 400%;
+  animation: gradientBG 12s ease infinite;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: white;
+}
+
+/* Animated Background */
+@keyframes gradientBG {
+  0% {
+    background-position: 0% 50%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+/* Back Button */
+.back-btn {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+
+  padding: 10px 18px;
+
+  border: none;
+  border-radius: 10px;
+
+  cursor: pointer;
+
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+
+  font-weight: 600;
+  backdrop-filter: blur(10px);
+
+  transition: 0.3s;
+}
+
+.back-btn:hover {
+  transform: translateX(-3px);
+  background: rgba(255, 255, 255, 0.3);
+}
+
+/* Bus Information Card */
+.bus-card {
+  width: 100%;
+  max-width: 520px;
+
+  margin-top: 70px;
+  padding: 25px;
+
+  border-radius: 20px;
+
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(20px);
+
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.25);
+
+  text-align: center;
+
+  animation: fadeIn 0.6s ease;
+}
+
+.bus-card h2 {
+  font-size: 26px;
+  margin-bottom: 10px;
+}
+
+.bus-card p {
+  margin: 8px 0;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+/* Seat Layout Container */
+.seat-grid {
+  margin-top: 30px;
+
+  display: grid;
+
+  /* ONLY 3 SEATS PER ROW */
+  grid-template-columns: repeat(3, 70px);
+
+  gap: 16px;
+
+  padding: 25px;
+
+  border-radius: 20px;
+
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(15px);
+
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.2);
+}
+
+/* Seat Button */
+.seat-grid button {
+  width: 70px;
+  height: 55px;
+
+  border: none;
+  border-radius: 14px;
+
+  font-size: 14px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: all 0.3s ease;
+}
+
+/* Available Seat */
+.available {
+  background: linear-gradient(135deg, #00c853, #69f0ae);
+  color: white;
+
+  box-shadow: 0 5px 15px rgba(0, 200, 83, 0.4);
+}
+
+.available:hover {
+  transform: translateY(-4px) scale(1.05);
+
+  box-shadow: 0 10px 20px rgba(0, 200, 83, 0.5);
+}
+
+/* Selected Seat */
+.selected {
+  background: linear-gradient(135deg, #2196f3, #00e5ff);
+  color: white;
+
+  transform: scale(1.08);
+
+  box-shadow: 0 8px 20px rgba(33, 150, 243, 0.6);
+}
+
+/* Booked Seat */
+.booked {
+  background: linear-gradient(135deg, #ff1744, #ff5252);
+  color: white;
+
+  cursor: not-allowed;
+
+  box-shadow: 0 5px 15px rgba(255, 23, 68, 0.5);
+
+  opacity: 0.95;
+}
+
+/* Legend */
+.seat-legend {
+  margin-top: 20px;
+
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.legend-box {
+  width: 18px;
+  height: 18px;
+  border-radius: 4px;
+}
+
+.legend-available {
+  background: #00c853;
+}
+
+.legend-selected {
+  background: #2196f3;
+}
+
+.legend-booked {
+  background: #ff1744;
+}
+
+/* Payment Button */
+.pay-btn {
+  margin-top: 30px;
+
+  padding: 14px 35px;
+
+  border: none;
+  border-radius: 12px;
+
+  cursor: pointer;
+
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+
+  background: linear-gradient(
+    135deg,
+    #ff512f,
+    #dd2476,
+    #7b2ff7
+  );
+
+  background-size: 300% 300%;
+
+  transition: 0.3s;
+}
+
+.pay-btn:hover {
+  transform: translateY(-3px);
+
+  box-shadow: 0 10px 25px rgba(221, 36, 118, 0.5);
+}
+
+/* Fade Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .seat-grid {
+    grid-template-columns: repeat(3, 60px);
+    gap: 12px;
+  }
+
+  .seat-grid button {
+    width: 60px;
+    height: 50px;
+    font-size: 13px;
+  }
+
+  .bus-card {
+    width: 95%;
+  }
+}
+.booked {
+  background: #ff2d55 !important;
+  color: white !important;
+  border: 2px solid #c70039 !important;
+  cursor: not-allowed;
+}

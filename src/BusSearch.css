@@ -1,0 +1,371 @@
+/* ==========================
+   GLOBAL
+========================== */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+.search-container {
+  min-height: 100vh;
+  padding: 30px;
+
+  background: #f8fafc;
+}
+
+/* ==========================
+   HEADER
+========================== */
+
+.search-container h2 {
+  text-align: center;
+
+  font-size: 36px;
+  font-weight: 700;
+
+  color: #8a4573;
+
+  margin-bottom: 30px;
+}
+
+/* ==========================
+   BACK BUTTON
+========================== */
+
+.back-btn {
+  position: fixed;
+
+  top: 20px;
+  left: 20px;
+
+  border: none;
+
+  padding: 12px 20px;
+
+  border-radius: 12px;
+
+  cursor: pointer;
+
+  color: white;
+
+  font-size: 15px;
+  font-weight: 600;
+
+  background: linear-gradient(
+    90deg,
+    #ef4444,
+    #dc2626
+  );
+
+  transition: 0.3s;
+}
+
+.back-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(239,68,68,0.35);
+}
+
+/* ==========================
+   SEARCH PANEL (FIXED INPUT VISIBILITY)
+========================== */
+
+.search-form {
+  max-width: 1200px;
+
+  margin: auto;
+  margin-bottom: 30px;
+
+  background: white;
+
+  padding: 25px;
+
+  border-radius: 20px;
+
+  display: grid;
+
+  grid-template-columns: 1fr 1fr auto;
+
+  gap: 15px;
+
+  box-shadow: 0 8px 30px rgba(168, 73, 137, 0.08);
+}
+
+/* INPUT FIX (IMPORTANT) */
+.search-form input {
+  height: 55px;
+
+  padding: 0 18px;
+
+  border-radius: 12px;
+
+  border: 2px solid #cbd5e1;
+
+  outline: none;
+
+  font-size: 15px;
+
+  color: #0f172a;              /* ✅ FIX: visible typed text */
+  background: #ffffff;
+
+  transition: 0.3s;
+}
+
+.search-form input::placeholder {
+  color: #64748b;             /* ✅ FIX: visible placeholder */
+}
+
+.search-form input:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 4px rgba(37,99,235,0.15);
+}
+
+/* SEARCH BUTTON */
+.search-form button {
+  height: 55px;
+
+  padding: 0 30px;
+
+  border: none;
+
+  border-radius: 12px;
+
+  cursor: pointer;
+
+  color: white;
+
+  font-size: 15px;
+  font-weight: 600;
+
+  background: linear-gradient(90deg, #2563eb, #3b82f6);
+
+  transition: 0.3s;
+}
+
+.search-form button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(37,99,235,0.3);
+}
+
+/* ==========================
+   ERROR
+========================== */
+
+.error {
+  text-align: center;
+
+  color: #dc2626;
+
+  font-weight: 600;
+
+  margin-bottom: 15px;
+}
+
+/* ==========================
+   BUS LIST
+========================== */
+
+.bus-list {
+  max-width: 1200px;
+
+  margin: auto;
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 18px;
+}
+
+/* ==========================
+   BUS CARD (IMPROVED LAYOUT)
+========================== */
+
+.bus-card {
+  background: white;
+
+  border-radius: 18px;
+
+  padding: 22px;
+
+  display: grid;
+
+  grid-template-columns: 2fr 2fr 1fr;
+
+  align-items: center;
+
+  gap: 20px;
+
+  box-shadow: 0 8px 25px rgba(165, 82, 130, 0.08);
+
+  transition: 0.3s;
+}
+
+.bus-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.12);
+}
+
+/* ==========================
+   BUS NAME
+========================== */
+
+.bus-card h3 {
+  color: #0f172a;
+
+  font-size: 22px;
+  font-weight: 700;
+
+  margin-bottom: 8px;
+}
+
+/* ==========================
+   ROUTE (FROM → TO FIXED VISIBILITY)
+========================== */
+
+.route {
+  font-size: 18px;
+  font-weight: 700;
+
+  color: #1d4ed8;
+
+  margin-bottom: 6px;
+}
+
+/* ==========================
+   DETAILS BLOCK
+========================== */
+
+.bus-card p {
+  color: #334155;
+
+  margin: 5px 0;
+
+  font-size: 15px;
+}
+
+/* Departure & Arrival highlight */
+.bus-card p:nth-of-type(2),
+.bus-card p:nth-of-type(3) {
+  font-weight: 600;
+  color: #0f172a;
+}
+
+/* ==========================
+   PRICE (VERY CLEAR)
+========================== */
+
+.price {
+  font-size: 20px;
+  font-weight: 800;
+
+  color: #2563eb;
+
+  background: #eff6ff;
+
+  padding: 10px 14px;
+
+  border-radius: 12px;
+
+  display: inline-block;
+
+  margin-top: 8px;
+}
+
+/* ==========================
+   SEATS
+========================== */
+
+.seat-good {
+  color: #16a34a;
+  font-weight: 700;
+}
+
+.seat-low {
+  color: #dc2626;
+  font-weight: 700;
+}
+
+/* ==========================
+   SELECT BUTTON
+========================== */
+
+.bus-card button {
+  border: none;
+
+  padding: 14px 24px;
+
+  border-radius: 12px;
+
+  cursor: pointer;
+
+  color: white;
+
+  font-size: 15px;
+  font-weight: 700;
+
+  background: linear-gradient(90deg, #16a34a, #22c55e);
+
+  transition: 0.3s;
+}
+
+.bus-card button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 25px rgba(34,197,94,0.35);
+}
+
+/* ==========================
+   NO DATA
+========================== */
+
+.bus-list > p {
+  background: white;
+
+  padding: 40px;
+
+  border-radius: 16px;
+
+  text-align: center;
+
+  color: #64748b;
+
+  font-size: 16px;
+
+  box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+}
+
+/* ==========================
+   MOBILE
+========================== */
+
+@media (max-width: 900px) {
+
+  .search-form {
+    grid-template-columns: 1fr;
+  }
+
+  .bus-card {
+    grid-template-columns: 1fr;
+  }
+
+  .bus-card button {
+    width: 100%;
+  }
+}
+
+@media (max-width: 600px) {
+
+  .search-container {
+    padding: 15px;
+  }
+
+  .search-container h2 {
+    font-size: 28px;
+    margin-top: 50px;
+  }
+
+  .back-btn {
+    padding: 10px 16px;
+  }
+}

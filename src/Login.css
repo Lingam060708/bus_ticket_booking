@@ -1,0 +1,168 @@
+/* Login.css - Professional Bus Ticket Booking UI */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Background for full page */
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Login container */
+.auth-card {
+  width: 380px;
+  padding: 30px 25px;
+  border-radius: 16px;
+
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(18px);
+
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.5);
+
+  text-align: center;
+  color: #fff;
+
+  animation: slideUp 0.5s ease;
+}
+
+/* Title */
+.auth-card h2 {
+  font-size: 28px;
+  margin-bottom: 20px;
+  letter-spacing: 1px;
+  color: #ffffff;
+}
+
+/* Input fields */
+.auth-card input {
+  width: 100%;
+  padding: 12px 14px;
+  margin: 10px 0;
+
+  border: none;
+  outline: none;
+  border-radius: 10px;
+
+  background: rgba(255, 255, 255, 0.15);
+  color: #fff;
+
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+.auth-card input::placeholder {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.auth-card input:focus {
+  background: rgba(255, 255, 255, 0.25);
+  box-shadow: 0 0 0 2px #00c6ff;
+}
+
+/* Login button */
+.login-btn {
+  width: 100%;
+  padding: 12px;
+  margin-top: 15px;
+
+  border: none;
+  border-radius: 10px;
+
+  font-size: 15px;
+  font-weight: 600;
+
+  color: #fff;
+  cursor: pointer;
+
+  background: linear-gradient(90deg, #0072ff, #00c6ff);
+
+  transition: all 0.3s ease;
+}
+
+.login-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0, 114, 255, 0.5);
+}
+
+/* Admin button */
+.admin-btn {
+  width: 100%;
+  padding: 12px;
+
+  margin-top: 15px;
+
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+
+  background: transparent;
+  color: #fff;
+
+  font-size: 14px;
+  font-weight: 500;
+
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.admin-btn:hover {
+  background: rgba(255, 255, 255, 0.15);
+  border-color: #00c6ff;
+}
+
+/* Register text */
+.auth-card p {
+  margin-top: 15px;
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+/* clickable link */
+.link {
+  color: #00c6ff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.link:hover {
+  text-decoration: underline;
+}
+
+/* divider line */
+.auth-card hr {
+  margin: 20px 0;
+  border: none;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+/* Animation */
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Mobile responsiveness */
+@media (max-width: 480px) {
+  .auth-card {
+    width: 90%;
+    padding: 25px 18px;
+  }
+
+  .auth-card h2 {
+    font-size: 24px;
+  }
+}

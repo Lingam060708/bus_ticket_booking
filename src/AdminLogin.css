@@ -1,0 +1,159 @@
+/* Full Page */
+.admin-login-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: linear-gradient(
+    135deg,
+    #0f172a,
+    #1e293b,
+    #334155
+  );
+
+  font-family: "Poppins", sans-serif;
+  position: relative;
+}
+
+/* Back Button */
+.back-btn {
+  position: absolute;
+  top: 25px;
+  left: 25px;
+
+  padding: 10px 18px;
+
+  border: none;
+  border-radius: 10px;
+
+  background: rgba(255, 255, 255, 0.12);
+  color: white;
+
+  font-size: 15px;
+  font-weight: 500;
+
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.back-btn:hover {
+  background: rgba(255, 255, 255, 0.2);
+  transform: translateX(-3px);
+}
+
+/* Admin Card */
+.admin-card {
+  width: 420px;
+  padding: 40px;
+
+  border-radius: 24px;
+
+  background: rgba(255, 255, 255, 0.08);
+
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+
+  border: 1px solid rgba(255, 255, 255, 0.15);
+
+  box-shadow:
+    0 15px 40px rgba(0, 0, 0, 0.4);
+
+  text-align: center;
+
+  color: white;
+}
+
+/* Title */
+.admin-card h2 {
+  margin-bottom: 30px;
+
+  font-size: 30px;
+  font-weight: 700;
+
+  color: #ffffff;
+}
+
+/* Form Layout */
+.admin-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+/* Inputs */
+.admin-card input {
+  padding: 15px 18px;
+
+  border: none;
+  outline: none;
+
+  border-radius: 12px;
+
+  font-size: 15px;
+
+  background: rgba(255, 255, 255, 0.12);
+  color: white;
+
+  transition: all 0.3s ease;
+}
+
+.admin-card input::placeholder {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.admin-card input:focus {
+  background: rgba(255, 255, 255, 0.18);
+
+  box-shadow:
+    0 0 12px rgba(59, 130, 246, 0.8);
+}
+
+/* Login Button */
+.admin-card button[type="submit"] {
+  margin-top: 10px;
+
+  padding: 15px;
+
+  border: none;
+  border-radius: 12px;
+
+  cursor: pointer;
+
+  font-size: 16px;
+  font-weight: 600;
+
+  color: white;
+
+  background: linear-gradient(
+    90deg,
+    #2563eb,
+    #3b82f6
+  );
+
+  transition: all 0.3s ease;
+}
+
+.admin-card button[type="submit"]:hover {
+  transform: translateY(-2px);
+
+  box-shadow:
+    0 8px 25px rgba(59, 130, 246, 0.5);
+}
+
+/* Mobile */
+@media (max-width: 500px) {
+  .admin-card {
+    width: 90%;
+    padding: 25px;
+  }
+
+  .admin-card h2 {
+    font-size: 24px;
+  }
+
+  .back-btn {
+    top: 15px;
+    left: 15px;
+  }
+}
